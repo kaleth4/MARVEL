@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Marvel Product Slider</title>
+
+<link rel="stylesheet" href="css/style.css"/>
+<link rel="stylesheet" type="text/css" href="css/lightslider.css"/>
+<!--Jquery-->
+<script type="text/javascript" src="js/JQuery3.3.1.js"></script>
+<script type="text/javascript" src="js/lightslider.js"></script>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto&display=swap" rel="stylesheet">
+
+  <!-- LightSlider CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lightslider@1.1.6/dist/css/lightslider.min.css"/>
+
+  <!-- Custom CSS -->
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Roboto', sans-serif;
+      background-color: #a4152c;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .container {
+      width: 100%;
+      display: absolute;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      margin: 0;
+    }
+
+      .logo-section {
+  width: 100%;
+  background-color: #a4152c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 0 10px 0;
+}
+
+.logo-marvel {
+  width: 200px;
+  height: auto;
+}
+
+    .box {
+      width: 350px;
+      height: 610px;
+      background-color: #1e1e26;
+      border-radius: 10px;
+      box-shadow: 2px 10px 12px rgba(0,0,0,0.5);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      margin: 0 10px;
+      transition: all 0.3s ease;
+    }
+
+    .box:hover {
+      background-color: #17171d;
+      transform: scale(1.02);
+    }
+
+    .marvel {
+      font-family: 'Bebas Neue', cursive;
+      font-size: 25px;
+      color: #32323e;
+      letter-spacing: 2px;
+      margin-top: 15px;
+    }
+
+    .box:hover .marvel {
+      color: #c0292b;
+    }
+
+    .model {
+      height: 350px;
+      max-width: 100%;
+      object-fit: contain;
+    }
+
+    .details {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .details p {
+      color: #6a6a74;
+      font-size: 15px;
+      margin-top: 10px;
+    }
+
+    .logo {
+      height: 60px;
+      margin-bottom: 10px;
+    }
+
+    /* Responsive */
+    @media (max-width: 720px) {
+      .box {
+        width: 90%;
+        height: auto;
+      }
+      .model {
+        height: 250px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sección del logo superior -->
+  <div class="logo-section">
+    <img src="MARVEL.png" alt="Marvel Logo" class="logo-marvel">
+  </div>
+
+  <!-- Slider container -->
+  <div class="container">
+    <ul id="autoWidth" class="cS-hidden">
+      <!-- Slide 1 -->
+      <li>
+      <div class="box">
+        <p class="marvel">MARVEL</p>
+        <img class="model" src="Ant-Man.png" alt="Ant-Man">
+        <div class="details">
+          <img class="logo" src="AntMan-logo.png" alt="Ant-Man Logo">
+          <p>Ant-Man joins the Avengers to stop an intergalactic threat with his shrinking tech.</p>
+        </div>
+      </div>
+    </li>
+    <!-- Slide 2 -->
+    <li>
+      <div class="box">
+        <p class="marvel">MARVEL</p>
+        <img class="model" src="DeadPool.png" alt="Deadpool">
+        <div class="details">
+          <img class="logo" src="Deadpool-logo.png" alt="Deadpool Logo">
+          <p>Deadpool slashes through chaos with his unmatched sarcasm and dual blades.</p>
+        </div>
+      </div>
+    </li>
+    <!-- Slide 3 -->
+    <li>
+      <div class="box">
+        <p class="marvel">MARVEL</p>
+        <img class="model" src="SpiderMan.png" alt="Spider-Man">
+        <div class="details">
+          <img class="logo" src="img/SpiderMan-logo.png" alt="Spider-Man Logo">
+          <p>Spider-Man swings into action to save New York from evil masterminds.</p>
+        </div>
+      </div>
+    </li>
+    <!-- Slide 4 -->
+    <li>
+      <div class="box">
+        <p class="marvel">MARVEL</p>
+        <img class="model" src="Venom.png" alt="Venom">
+        <div class="details">
+          <img class="logo" src="Venom-logo.png" alt="Venom Logo">
+          <p>Venom unleashes his alien power to take down anything that threatens his host.</p>
+        </div>
+      </div>
+    </li>
+    <!-- Slide 5 -->
+    <li>
+      <div class="box">
+        <p class="marvel">MARVEL</p>
+        <img class="model" src="Thor.png" alt="Thor">
+        <div class="details">
+          <img class="logo" src="Thor-logo.png" alt="Thor Logo">
+          <p>Thor calls upon Mjolnir and lightning to battle ancient Asgardian enemies.</p>
+        </div>
+      </div>
+    </li>
+    <!-- Slide 6 -->
+    <li>
+      <div class="box">
+        <p class="marvel">MARVEL</p>
+        <img class="model" src="IronMan.png" alt="Iron Man">
+        <div class="details">
+          <img class="logo" src="IronMan-logo.png" alt="Iron Man Logo">
+          <p>Iron Man suits up with tech and intelligence to protect the world from threats.</p>
+        </div>
+      </div>
+    </li>
+  </ul>
+</div>
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<!-- LightSlider JS -->
+<script src="https://cdn.jsdelivr.net/npm/lightslider@1.1.6/dist/js/lightslider.min.js"></script>
+
+<!-- Init Script -->
+<script>
+  $(document).ready(function() {
+    $('#autoWidth').lightSlider({
+      autoWidth: true,
+      loop: true,
+      slideMove: 1,
+      easing: 'cubic-bezier(0.25, 0, 0.25, 1)',
+      speed: 600,
+      onSliderLoad: function() {
+        $('#autoWidth').removeClass('cS-hidden');
+       
+      }
+    });
+  });
+</script>
+</body>
+</html>
